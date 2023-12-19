@@ -1,1 +1,0 @@
-As the name implies, this is a junk script that I use for testing. It has no significance for LinuxFix

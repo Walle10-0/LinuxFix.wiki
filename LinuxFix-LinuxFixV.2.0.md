@@ -1,0 +1,1 @@
+This is the main script to initialize LinuxFix. It runs a handful of system checks and starts all the other scripts in LinuxFix located in LinuxFix/core-files.

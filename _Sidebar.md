@@ -1,3 +1,0 @@
-test page
-
-sample text

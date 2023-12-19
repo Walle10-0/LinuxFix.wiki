@@ -1,0 +1,1 @@
+The 'old stuff' folder is a folder for files that I don't use anymore. I kept it in there in case you want anything like the rickroll script.
